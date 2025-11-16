@@ -19,8 +19,7 @@ module counter::counter {
     counter.value = counter.value + 1;
   }
 
-  public fun set_vma
-  alue(counter: &mut Counter, value: u64, ctx: &TxContext) {
+  public fun set_value(counter: &mut Counter, value: u64, ctx: &TxContext) {
     assert!(counter.owner == ctx.sender(), 0);
     counter.value = value;
   }
