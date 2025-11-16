@@ -1,0 +1,11 @@
+# Frontend ignores
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.vite/
+
+# Move build folder
+move/*/build/
+
+# macOS junk
+.DS_Store
